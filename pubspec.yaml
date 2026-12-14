@@ -1,0 +1,25 @@
+name: smartcare_virtual_hospital
+description: SmartCare Virtual Hospital - Flutter app with a local Hive database (educational prototype).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  intl: '>=0.19.0 <1.0.0'
+  crypto: ^3.0.3
+  http: ^1.2.2
+  fl_chart: ^0.69.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
